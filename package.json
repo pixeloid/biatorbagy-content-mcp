@@ -1,0 +1,29 @@
+{
+  "name": "biatorbagy-content-mcp",
+  "version": "1.0.0",
+  "description": "MCP szerver a BiatorbágyOn hírek és események kezeléséhez",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "biatorbagy",
+    "content-management"
+  ],
+  "author": "BiatorbágyOn",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@supabase/supabase-js": "^2.49.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.18",
+    "typescript": "^5.7.3"
+  }
+}
